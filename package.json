@@ -1,25 +1,21 @@
 {
-  "name": "renusarika-portfolio",
-  "version": "2.0.0",
+  "name": "renusarika-chromatic-portfolio",
   "private": true,
+  "version": "1.0.0",
   "type": "module",
-  "engines": { "node": "^22.12.0 || >=24.0.0" },
   "scripts": {
     "dev": "vite --host 0.0.0.0",
-    "build": "vue-tsc --noEmit && vite build",
-    "typecheck": "vue-tsc --noEmit",
-    "preview": "vite preview --host 0.0.0.0",
-    "test": "vitest run",
-    "check:assets": "node scripts/check-assets.mjs"
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0"
   },
-  "dependencies": { "vue": "3.5.45", "three": "0.187.0" },
+  "dependencies": {
+    "@vitejs/plugin-vue": "^5.2.1",
+    "gsap": "^3.12.5",
+    "lenis": "^1.1.18",
+    "three": "^0.171.0",
+    "vue": "^3.5.13"
+  },
   "devDependencies": {
-    "@types/node": "26.6.6",
-    "@types/three": "0.187.0",
-    "@vitejs/plugin-vue": "6.0.11",
-    "typescript": "5.9.3",
-    "vite": "8.3.8",
-    "vitest": "5.1.0",
-    "vue-tsc": "3.3.14"
+    "vite": "^6.1.0"
   }
 }

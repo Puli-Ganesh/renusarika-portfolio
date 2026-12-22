@@ -1,56 +1,67 @@
-# Rachamalli Renusarika — Portfolio
+# Rachamalli Renusarika — colorful 3D portfolio
 
-Rebuilt from the supplied November 17 brief. A responsive Vue 3 + TypeScript portfolio with three original portraits, an interactive scheduling schematic, and a five-part Three.js training module. No account, API key, backend, or environment variables are required.
+A complete responsive Vue 3 + Three.js portfolio. It includes her **two supplied photographs**, both **original certificates converted to WebP images**, a downloadable PDF résumé, two real projects, professional summary, education, and experience.
 
-## Run locally
+## Quick start
 
-Use Node.js 24 LTS and npm. Extract the ZIP, open a terminal in this folder, then run:
+Requirements: Node.js 20.19+ or Node 22.
 
-```sh
-npm ci
+```bash
+npm install
 npm run dev
 ```
 
-Open the local URL printed in the terminal. Do not open `index.html` by double-clicking it.
+Visit the local URL printed by Vite. To create a deployable site:
 
-## Production build
-
-```sh
+```bash
 npm run build
 npm run preview
 ```
 
-The included `dist/` is the successfully built static site. For Vercel, import this folder with framework **Vite**, build command `npm run build`, and output directory `dist`. No deployment has been performed. A static host can also serve the contents of `dist/` directly. Relative asset paths support hosting beneath a subdirectory.
+## Deploy on Vercel
 
-## Change content
+Import this folder as a Git repository, or upload the project to GitHub and import it into Vercel.
 
-- All profile text, project summaries, experience, and optional public links: `src/content/portfolio.ts`.
-- Photo files: `public/images/`. Original upload mapping is in `docs/PHOTO_SOURCES.json`. Update dimensions and alt text in the content file if replacing them.
-- Original résumé: `public/resume/Rachamalli_Renusarika_Resume.pdf`. Rebuild after replacing any public asset.
-- Colors, typography, and responsive layout: `src/style.css`.
-- Three.js geometry and camera: `src/three/model.ts` and `src/three/exhibit.ts`.
+- Framework preset: Vite
+- Install command: `npm install`
+- Build command: `npm run build`
+- Output directory: `dist`
+- Environment variables: none required
 
-GitHub, LinkedIn, source, and demo links are omitted until verified URLs are supplied. The scheduling visualization is explicitly an illustration, not the trained PPO model. No benchmark percentages, employment dates, or additional claims were invented.
+`vercel.json` is already included.
 
-## Motion and accessibility
+## Site features
 
-Scrolling stays native; anchor links use CSS smooth scrolling. The portrait frame and backing separate without fragmenting the face. The GPU module expands as its figure enters view and reverses on upward scrolling. Stage buttons and assembled/separated controls also work with a keyboard. Manual views return to scroll control when scrolling resumes.
+- Color-rich editorial design with varied backgrounds, lively gradients, strong typography and responsive layouts.
+- A real WebGL hero sculpture using Three.js, floating holographic rings and animated particles.
+- A GPU training pipeline with a real interactive exploded 3D schematic. Choose “Explore 3D layers” to separate its layers and “Reassemble model” to restore it.
+- A reinforcement learning-inspired 3D task scheduler with an animated illustrative progress demo. **The demo is not a measured or real PPO model result.**
+- Smooth scroll on desktop using Lenis and GSAP, reveal transitions and delicate motion.
+- Reduced-motion support, keyboard controls, certificate lightbox, mobile navigation and functional contact links.
+- Two internship certificates presented **as WebP images, not PDFs**, exactly as requested.
+- Both photographs are placed in the hero and about sections.
+- No target-employer name or artificial “scroll to explore”, “in motion”, fake jobs, invented benchmarks, or fabricated links.
 
-Three.js loads only near its figure and only if WebGL2 is available. Rendering is on demand and stops offscreen or in a hidden tab. Capable phones use reduced geometry/shadow cost and capped pixel density. An original layered SVG remains available if WebGL fails or is too slow. System reduced-motion preferences and the footer's **Reduce animations** control use static, readable views. The setting lasts for the current page visit.
+## Verified content and provenance
 
-## Validation
+From the supplied résumé:
+- B.Tech CSE (CIC), expected 2027, 8.88/10 CGPA.
+- RL intelligent task scheduling using PPO, Python, PyTorch and Gymnasium.
+- GPU-optimized deep learning training pipeline using PyTorch, CUDA and NumPy.
+- Internship exposure to AI/ML workflow and Salesforce development.
 
-```sh
-npm test
-npm run check:assets
-```
+From the attached certificates:
+- CHV Apps — AI & Machine Learning internship, May–November 2026.
+- Salesforce Developer Virtual Internship — December 2025–May 2026, 26 weeks.
 
-See `docs/VALIDATION.md` for the checks and their limits. `qa.html` is a local review page used with the development server after a build; it is not included in the production output.
+The certificates in `public/assets/` are **rasterized renders of the uploaded originals**. For the Salesforce certificate, empty page whitespace below the certificate was cropped for visual presentation. Original text/artwork was not altered. The original PDFs are not deployed as certificate links.
 
-## Résumé note
+## Update later
 
-The bundled PDF is the available original `Rachamalli_Renusarika_Updated_ML_Projects_CHV_Apps(1).pdf`, copied without alteration. Its phone number remains in the downloadable PDF; no phone number is displayed on the website. Review the PDF before publishing if you want that contact detail removed. The newer named résumé could not be retrieved during this build.
+- Change text, colors, sections: `src/App.vue` and `src/style.css`
+- Change 3D effects: `src/components/ThreeArtifact.vue`
+- Change photos: replace `public/assets/portrait-1.webp` and `portrait-2.webp`
+- Change certs: replace certificate WebP images
+- Change résumé: replace `public/assets/Rachamalli_Renusarika_Resume.pdf`
 
-## Included files
-
-Source, pinned dependency lockfile, optimized local photographs, local font and license, original résumé, focused tests, and compiled `dist/`. Dependency folders and temporary build outputs are excluded.
+The 3D artifacts are intentionally **conceptual visualizations**. They are not actual model outputs or physical reconstructions of specific GPUs. The site has no backend and no tracking scripts.
